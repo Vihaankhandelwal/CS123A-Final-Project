@@ -1,0 +1,7 @@
+biopython>=1.81
+numpy>=1.24
+scipy>=1.11
+dendropy>=4.6
+matplotlib>=3.7
+seaborn>=0.12
+pandas>=2.0
